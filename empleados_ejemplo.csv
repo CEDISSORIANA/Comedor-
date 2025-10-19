@@ -1,0 +1,11 @@
+id,name,area,turno
+EMP001,"Miguel Ángel",Nóminas,T1
+EMP002,"Ana Pérez",Almacén,T1
+EMP003,"Luis Gómez",Recepción,T2
+EMP004,"María López",Limpieza,T2
+EMP005,"Carlos Ruiz",Seguridad,T3
+EMP006,"Sofía Torres",Cocina,T3
+EMP007,"José Ramírez",Nominas,T1
+EMP008,"Laura Villa",Almacén,T2
+EMP009,"Diego Fernández",Logística,T3
+EMP010,"Paola Sánchez",Compras,T1

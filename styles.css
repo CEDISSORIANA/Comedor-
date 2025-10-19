@@ -1,0 +1,8 @@
+body { font-family: Arial, Helvetica, sans-serif; margin:0; padding:0; }
+.app { padding: 20px; max-width: 900px; margin: 0 auto; }
+.header { display:flex; gap:12px; align-items:center; }
+.card { border:1px solid #ddd; padding:16px; border-radius:8px; margin-top:12px; }
+.success { background:#e6fff0; border-color:#9be6b8; }
+.error { background:#fff0f0; border-color:#f2b3b3; }
+.center { display:flex; align-items:center; justify-content:center; }
+.anim { font-weight:700; }
